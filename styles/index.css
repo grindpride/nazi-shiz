@@ -1,0 +1,26 @@
+/* Отступ между текстом и иллюстрациями на dual-layout слайдах */
+
+.slidev-layout.two-columns {
+  gap: 2.75rem;
+}
+
+.slidev-layout.two-columns .col-left {
+  padding-right: 0.25rem;
+}
+
+.slidev-layout.two-columns .col-right {
+  padding-left: 0.5rem;
+}
+
+/* image-right / image-left: внешняя сетка без класса two-columns */
+.grid.grid-cols-2.auto-rows-fr {
+  column-gap: 2rem;
+}
+
+.grid.grid-cols-2.auto-rows-fr > .slidev-layout {
+  padding-right: 1.25rem !important;
+}
+
+.slidev-layout.two-columns blockquote {
+  margin-right: 0.5rem;
+}
