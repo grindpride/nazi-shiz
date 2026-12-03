@@ -185,20 +185,20 @@ layout: two-cols
 # Подготовка к шизе
 
 Летать умел: ещё в WWI гонял истребители.  
-Это не «сел и погнали» — это **проект**.
+
 
 - С осени 1940 — тренировки на **Bf 110**  
   у тест-пилотов Messerschmitt
 - Себе бронирует личный борт:  
   допбаки, радиокомпас, кислород
 - Перед стартом отдаёт адъютанту  
-  **письмо Гитлеру**: «я щас мирить Англию»
+  **письмо Гитлеру**
 - Бомбовая нагрузка могла быть 1200кг
 ::right::
 
 <div class="flex flex-col items-center justify-center h-full gap-3 pl-0">
 <img src="/images/bf110.jpg" class="rounded max-h-full max-w-full object-contain" />
-<div class="text-xs opacity-60">Bf 110 — тюнинг под личную миссию</div>
+<div class="text-xs opacity-60">Bf 110</div>
 </div>
 
 ---
@@ -308,6 +308,15 @@ layout: two-cols
 <div class="flex flex-col items-center justify-center h-full gap-3 pl-0">
 <img src="/images/hess-nuremberg-mug.jpg" class="rounded max-h-full" />
 <div class="text-xs opacity-60">Нюрнберг, тюремный портрет</div>
+</div>
+
+---
+layout: center
+class: text-center
+---
+
+<div class="text-9xl font-bold leading-none">
+анекдот
 </div>
 
 ---
