@@ -14,6 +14,15 @@ const props = defineProps<{
 const { clicks } = useNav()
 const step = computed(() => clicks.value ?? 0)
 
+function asset(src?: string) {
+  if (!src)
+    return ''
+  const base = import.meta.env.BASE_URL || '/'
+  if (base === '/' || !src.startsWith('/') || src.startsWith(base))
+    return src
+  return `${base.replace(/\/$/, '')}${src}`
+}
+
 const showFirst = computed(() => step.value < 1)
 const showSecond = computed(() => {
   if (step.value < 1)
@@ -42,13 +51,13 @@ const isZoomed = computed(() => !!props.shrink && step.value >= 2)
       :class="{ 'photo-swap__frame--zoomed': isZoomed }"
     >
       <img
-        :src="first"
+        :src="asset(first)"
         class="photo-swap__img rounded"
         :class="{ 'photo-swap__img--hidden': !showFirst }"
         alt=""
       >
       <img
-        :src="second"
+        :src="asset(second)"
         class="photo-swap__img rounded"
         :class="{
           'photo-swap__img--hidden': !showSecond,
@@ -58,7 +67,7 @@ const isZoomed = computed(() => !!props.shrink && step.value >= 2)
       >
       <img
         v-if="third"
-        :src="third"
+        :src="asset(third)"
         class="photo-swap__img rounded"
         :class="{ 'photo-swap__img--hidden': !showThird }"
         alt=""

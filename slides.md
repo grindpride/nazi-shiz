@@ -9,6 +9,7 @@ class: text-center
 transition: slide-left
 mdc: true
 colorSchema: dark
+routerMode: hash
 fonts:
   sans: 'IBM Plex Sans'
   serif: 'IBM Plex Serif'
