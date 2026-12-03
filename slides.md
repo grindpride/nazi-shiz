@@ -74,8 +74,7 @@ class: text-left
 </div>
 
 ---
-layout: image-right
-image: /images/landsberg-group-1924.jpg
+layout: two-cols
 ---
 
 # Пивной путч
@@ -91,6 +90,13 @@ image: /images/landsberg-group-1924.jpg
 
 > «Улицу просрали.  
 > Зато написали бестселлер.»
+
+::right::
+
+<div class="flex flex-col items-center justify-center h-full gap-2 pl-4">
+<img src="/images/landsberg-group-1924.jpg" class="rounded max-h-75 object-cover" />
+<div class="text-xs opacity-60 text-center">Ландсберг, 1924</div>
+</div>
 
 ---
 
@@ -130,8 +136,8 @@ layout: two-cols
 ::right::
 
 <div class="flex flex-col items-center justify-center h-full gap-2 pl-4">
-<img src="/images/landsberg-group-1924.jpg" class="rounded max-h-75 object-cover" />
-<div class="text-xs opacity-60 text-center">Ландсберг, 1924</div>
+<img src="/images/heiden-hess-hitler.jpg" class="rounded max-h-75 object-cover" />
+<div class="text-xs opacity-60 text-center">Гитлер и Гесс</div>
 </div>
 
 ---
@@ -306,8 +312,8 @@ layout: two-cols
 </div>
 
 ---
-layout: image-right
-image: /images/nuremberg-dock.jpg
+layout: two-cols
+clicks: 1
 ---
 
 # Нюрнберг: скамейка зла
@@ -321,6 +327,15 @@ image: /images/nuremberg-dock.jpg
 
 Дальше — по каждому.  
 **Гесс — в самом конце.**
+
+::right::
+
+<div class="relative h-full w-full pl-4">
+  <PhotoSwap
+    first="/images/nuremberg-dock.jpg"
+    second="/images/nuremberg-dock-hess.jpg"
+  />
+</div>
 
 ---
 layout: two-cols
@@ -609,8 +624,7 @@ layout: two-cols
 </div>
 
 ---
-layout: image-right
-image: /images/spandau-1951.jpg
+layout: two-cols
 ---
 
 # Шпандау: отель на четверых охранников
@@ -627,6 +641,12 @@ image: /images/spandau-1951.jpg
   **с ним особо не дружат**
 
 Тюрьма одна. Компании разные.
+
+::right::
+
+<div class="flex items-center justify-center h-full pl-4">
+<img src="/images/spandau-1951.jpg" class="rounded max-h-full max-w-full object-contain" />
+</div>
 
 ---
 layout: two-cols
