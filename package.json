@@ -4,12 +4,16 @@
   "private": true,
   "description": "Slidev: исторический стендап про Рудольфа Гесса (~15 мин)",
   "scripts": {
-    "dev": "slidev slides.md --open",
-    "build": "slidev build slides.md",
-    "export": "slidev export slides.md"
+    "dev": "env -u VSCODE_CWD -u VSCODE_PID slidev slides.md --port 3030 --open",
+    "build": "env -u VSCODE_CWD -u VSCODE_PID slidev build slides.md",
+    "export": "env -u VSCODE_CWD -u VSCODE_PID slidev export slides.md",
+    "preview": "env -u VSCODE_CWD -u VSCODE_PID slidev slides.md --port 3030"
   },
   "license": "UNLICENSED",
   "devDependencies": {
+    "@iconify-json/carbon": "^1.2.30",
+    "@iconify-json/ph": "^1.2.2",
+    "@iconify-json/svg-spinners": "^1.2.4",
     "@slidev/cli": "^53.2.1",
     "@slidev/theme-default": "^0.25.0"
   }
