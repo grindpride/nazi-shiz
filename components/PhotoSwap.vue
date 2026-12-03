@@ -77,7 +77,8 @@ const isZoomed = computed(() => !!props.shrink && step.value >= 2)
 <style scoped>
 .photo-swap {
   position: absolute;
-  inset: 4% 8%;
+  /* Was 4% 8% — pull in ~20% more of the available box */
+  inset: 1% 2%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -86,7 +87,7 @@ const isZoomed = computed(() => !!props.shrink && step.value >= 2)
 }
 
 .photo-swap--captioned {
-  inset: 4% 6% 2%;
+  inset: 1% 2% 0.5%;
 }
 
 .photo-swap__click {
@@ -126,7 +127,7 @@ const isZoomed = computed(() => !!props.shrink && step.value >= 2)
 
 /* Same place and box — only scale content toward bottom-left */
 .photo-swap__img--crop-zoom {
-  transform: translate(-50%, -50%) scale(2);
+  transform: translate(-50%, 10%) scale(2.5);
   transform-origin: left bottom;
 }
 

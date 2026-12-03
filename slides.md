@@ -42,7 +42,7 @@ clicks: 2
 
 ::right::
 
-<div class="relative h-full w-full pl-4">
+<div class="relative h-full w-full pl-0">
   <PhotoSwap
     first="/images/slide3-reveal.jpg"
     second="/images/hess-young.jpg"
@@ -69,8 +69,8 @@ class: text-left
 
 ::right::
 
-<div class="flex items-center justify-center h-full pl-4">
-<img src="/images/hess-portrait-1933.jpg" class="rounded max-h-80 object-cover" />
+<div class="flex items-center justify-center h-full pl-0">
+<img src="/images/hess-portrait-1933.jpg" class="rounded max-h-full object-cover" />
 </div>
 
 ---
@@ -89,8 +89,8 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-2 pl-4">
-<img src="/images/landsberg-group-1924.jpg" class="rounded max-h-75 object-cover" />
+<div class="flex flex-col items-center justify-center h-full gap-2 pl-0">
+<img src="/images/landsberg-group-1924.jpg" class="rounded max-h-full object-cover" />
 <div class="text-xs opacity-60 text-center">Ландсберг, 1924</div>
 </div>
 
@@ -111,8 +111,8 @@ layout: two-cols
 
 ::right::
 
-<div class="flex items-center justify-center h-full pl-4">
-<img src="/images/slide6-salute.gif" class="rounded max-h-85 max-w-full object-contain" />
+<div class="flex items-center justify-center h-full pl-0">
+<img src="/images/slide6-salute.gif" class="rounded max-h-full max-w-full object-contain" />
 </div>
 
 ---
@@ -129,8 +129,8 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-2 pl-4">
-<img src="/images/heiden-hess-hitler.jpg" class="rounded max-h-75 object-cover" />
+<div class="flex flex-col items-center justify-center h-full gap-2 pl-0">
+<img src="/images/heiden-hess-hitler.jpg" class="rounded max-h-full object-cover" />
 <div class="text-xs opacity-60 text-center">Гитлер и Гесс</div>
 </div>
 
@@ -149,22 +149,24 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-2 pl-4">
-<img src="/images/slide8-reveal.png" class="rounded max-h-85 object-contain" />
+<div class="flex flex-col items-center justify-center h-full gap-2 pl-0">
+<img src="/images/slide8-reveal.png" class="rounded max-h-full object-contain" />
 </div>
 
 ---
-layout: center
+layout: two-cols
 ---
 
 # План-капкан
-
-<div class="text-left inline-block">
 
 1. Британия — «арийский кузен».
 2. Война с ней — баг.
 3. Значит, надо **лично пофиксить**.
 
+::right::
+
+<div class="flex items-center justify-center h-full pl-0">
+<img src="/images/slide9-meme.png" class="rounded max-h-full max-w-full object-contain" />
 </div>
 
 ---
@@ -194,8 +196,8 @@ layout: two-cols
 - Бомбовая нагрузка могла быть 1200кг
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-3 pl-4">
-<img src="/images/bf110.jpg" class="rounded" />
+<div class="flex flex-col items-center justify-center h-full gap-3 pl-0">
+<img src="/images/bf110.jpg" class="rounded max-h-full max-w-full object-contain" />
 <div class="text-xs opacity-60">Bf 110 — тюнинг под личную миссию</div>
 </div>
 
@@ -232,7 +234,7 @@ layout: two-cols
 
 ::right::
 
-<div class="flex items-center justify-center h-full pl-4">
+<div class="flex items-center justify-center h-full pl-0">
 <img src="/images/slide11-pin.png" class="rounded max-h-full max-w-full object-contain" />
 </div>
 
@@ -250,7 +252,7 @@ layout: two-cols
 
 ::right::
 
-<div class="flex items-center justify-center h-full pl-4">
+<div class="flex items-center justify-center h-full pl-0">
 <img src="/images/hess-plane-wreck.jpg" class="rounded max-h-full max-w-full object-contain" />
 </div>
 
@@ -285,8 +287,8 @@ class: text-left
 
 ::right::
 
-<div v-click="1" class="flex flex-col items-center justify-center h-full gap-3 pl-4">
-<img src="/images/slide15-meme.png" class="rounded max-h-85 max-w-full object-contain" />
+<div v-click="1" class="flex flex-col items-center justify-center h-full gap-3 pl-0">
+<img src="/images/slide15-meme.png" class="rounded max-h-full max-w-full object-contain" />
 </div>
 
 ---
@@ -303,8 +305,8 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-3 pl-4">
-<img src="/images/hess-nuremberg-mug.jpg" class="rounded max-h-85" />
+<div class="flex flex-col items-center justify-center h-full gap-3 pl-0">
+<img src="/images/hess-nuremberg-mug.jpg" class="rounded max-h-full" />
 <div class="text-xs opacity-60">Нюрнберг, тюремный портрет</div>
 </div>
 
@@ -327,7 +329,7 @@ clicks: 2
 
 ::right::
 
-<div class="relative h-full w-full pl-4">
+<div class="relative h-full w-full pl-0">
   <PhotoSwap
     first="/images/nuremberg-dock.jpg"
     second="/images/nuremberg-dock-hess.jpg"
@@ -351,8 +353,8 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-2 pl-4">
-<img src="/images/hess-nuremberg-mug.jpg" class="rounded max-h-85 object-cover" />
+<div class="flex flex-col items-center justify-center h-full gap-2 pl-0">
+<img src="/images/hess-nuremberg-mug.jpg" class="rounded max-h-full object-cover" />
 </div>
 
 ---
@@ -372,8 +374,8 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-3 pl-4">
-<img src="/images/nuremberg-courtroom.jpg" class="rounded" />
+<div class="flex flex-col items-center justify-center h-full gap-3 pl-0">
+<img src="/images/nuremberg-courtroom.jpg" class="rounded max-h-full max-w-full object-contain" />
 <div class="text-xs opacity-60">Зал Нюрнбергского процесса</div>
 </div>
 
@@ -397,7 +399,7 @@ layout: two-cols
 
 ::right::
 
-<div class="flex items-center justify-center h-full pl-4">
+<div class="flex items-center justify-center h-full pl-0">
 <img src="/images/spandau-1951.jpg" class="rounded max-h-full max-w-full object-contain" />
 </div>
 
@@ -429,7 +431,7 @@ clicks: 1
 
 ::right::
 
-<div class="relative h-full w-full pl-6">
+<div class="relative h-full w-full pl-0">
   <PhotoSwap
     first="/images/spandau-1983.jpg"
     second="/images/hess-spandau-late.jpg"
@@ -458,8 +460,8 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-3 pl-4">
-<img src="/images/hess-grave.jpg" class="rounded max-h-80" />
+<div class="flex flex-col items-center justify-center h-full gap-3 pl-0">
+<img src="/images/hess-grave.jpg" class="rounded max-h-full" />
 <div class="text-xs opacity-60">Могила в Вунзиделе (до сноса культа)</div>
 </div>
 
@@ -468,7 +470,7 @@ layout: center
 class: text-center
 ---
 
-<img src="/images/hess-then-now.jpg" class="rounded max-h-70 mx-auto" />
+<img src="/images/hess-then-now.jpg" class="rounded max-h-84 mx-auto" />
 
 <div class="pt-8 text-2xl font-semibold">
 Если ты шиз — тебе всё равно пизда

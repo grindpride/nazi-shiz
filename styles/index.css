@@ -1,7 +1,11 @@
-/* Отступ между текстом и иллюстрациями на dual-layout слайдах */
+/*
+  Text column keeps normal Slidev paddings (px-14 py-10 on .slidev-layout).
+  Image column gets more room: wider track + reclaims outer padding.
+*/
 
 .slidev-layout.two-columns {
   gap: 2.75rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.22fr);
 }
 
 .slidev-layout.two-columns .col-left {
@@ -9,18 +13,52 @@
 }
 
 .slidev-layout.two-columns .col-right {
-  padding-left: 0.5rem;
+  padding-left: 0;
+  /* Pull into the layout's right/top/bottom padding (px-14 / py-10) */
+  margin-top: -1.25rem;
+  margin-bottom: -1.25rem;
+  margin-right: -2.75rem;
+  width: calc(100% + 2.75rem);
+  height: calc(100% + 2.5rem);
+  min-height: 0;
 }
 
-/* image-right / image-left: внешняя сетка без класса two-columns */
+.slidev-layout.two-columns blockquote {
+  margin-right: 0.5rem;
+}
+
+/* image-right / image-left grid (non two-columns) */
 .grid.grid-cols-2.auto-rows-fr {
   column-gap: 2rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.22fr);
 }
 
 .grid.grid-cols-2.auto-rows-fr > .slidev-layout {
   padding-right: 1.25rem !important;
 }
 
-.slidev-layout.two-columns blockquote {
-  margin-right: 0.5rem;
+.grid.grid-cols-2.auto-rows-fr > :last-child {
+  margin-right: -1rem;
+  margin-top: -0.75rem;
+  margin-bottom: -0.75rem;
+}
+
+/* Right-column images fill the enlarged slot */
+.slidev-page .col-right img {
+  max-width: 100% !important;
+  max-height: 92% !important;
+  width: auto;
+  height: auto;
+}
+
+.slidev-page .col-right .flex.h-full,
+.slidev-page .col-right .relative.h-full {
+  padding-left: 0 !important;
+  padding-right: 0;
+  min-height: 0;
+}
+
+/* Center punchline photo */
+.slidev-page img.max-h-84 {
+  max-height: 22rem !important;
 }
