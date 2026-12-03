@@ -15,21 +15,22 @@ fonts:
   mono: 'IBM Plex Mono'
 ---
 
-# Рудольф Гесс
+# Шиз который слишком высоко взлетел
 
-### Заместитель фюрера, астролог по совместительству  
-### и человек, который **перепутал войну с Airbnb**
+---
+layout: center
+class: 'relative h-full w-full !p-0'
+clicks: 1
+---
 
-<div class="pt-8 opacity-70">
-исторический стендап · ~15 минут · чёрный юмор включён
-</div>
-
-<div class="abs-br m-4 text-xs opacity-40">
-фото: Wikimedia Commons / Bundesarchiv
-</div>
+<PhotoSwap
+  first="/images/title-reveal.jpg"
+  second="/images/hess-1935.jpg"
+/>
 
 ---
 layout: two-cols
+clicks: 1
 ---
 
 # Египетский мальчик делает б-р-р-р
@@ -42,11 +43,12 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-2 pl-4">
-<img src="/images/hess-young.jpg" class="rounded max-h-75 object-cover" />
-<div class="text-xs opacity-60 text-center px-2">
-Молодой Рудольф Гесс<br/>начало 1920-х
-</div>
+<div class="relative h-full w-full pl-4">
+  <PhotoSwap
+    first="/images/slide3-reveal.jpg"
+    second="/images/hess-young.jpg"
+    caption="Молодой Рудольф Гесс<br/>начало 1920-х"
+  />
 </div>
 
 ---
@@ -221,8 +223,7 @@ layout: default
 </div>
 
 ---
-layout: image-right
-image: /images/hess-plane-wreck.jpg
+layout: two-cols
 ---
 
 # Soft landing? Soft *нет*
@@ -238,6 +239,12 @@ image: /images/hess-plane-wreck.jpg
 
 Мира нет.  
 Зато есть **лучший мем 1941 года**.
+
+::right::
+
+<div class="flex items-center justify-center h-full pl-4">
+<img src="/images/hess-plane-wreck.jpg" class="rounded max-h-full max-w-full object-contain" />
+</div>
 
 ---
 layout: center
@@ -623,6 +630,7 @@ image: /images/spandau-1951.jpg
 
 ---
 layout: two-cols
+clicks: 1
 ---
 
 # 1966–1987: solo run
@@ -648,9 +656,12 @@ layout: two-cols
 
 ::right::
 
-<div class="flex flex-col items-center justify-center h-full gap-3 pl-6">
-<img src="/images/spandau-1983.jpg" class="rounded max-h-85" />
-<div class="text-xs opacity-60">Шпандау, 1980-е</div>
+<div class="relative h-full w-full pl-6">
+  <PhotoSwap
+    first="/images/spandau-1983.jpg"
+    second="/images/hess-spandau-late.jpg"
+    caption="Шпандау, 1980-е"
+  />
 </div>
 
 ---
@@ -678,17 +689,6 @@ layout: two-cols
 <img src="/images/hess-grave.jpg" class="rounded max-h-80" />
 <div class="text-xs opacity-60">Могила в Вунзиделе (до сноса культа)</div>
 </div>
-
----
-layout: center
-class: text-center
----
-
-# Эпилог
-
-Хотел **спасти мир**.  
-Стал **заключённым №7**.  
-Досидел так, что **тюрьму держали ради него одного**.
 
 ---
 layout: center
